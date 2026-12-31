@@ -1,0 +1,60 @@
+.section__data{
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    min-height: 100vh;
+    height: 100vh;
+    background-color: rgb(255, 255, 255);
+    z-index: 1000;
+    position: sticky;
+}
+
+.nav__space{
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    min-height: 300px;
+    justify-content: space-around;
+    max-height: 100vh;
+    align-items: center;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.elements__container{
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 0px;
+    padding: 20px;
+    font-weight: 500;
+    width: 90%;
+    height: max-content;
+    font-size: clamp(9px, 1vw + .4rem, 19px);
+}
+
+.second__box{
+    margin: 30px;
+}
+
+.title{
+    margin: 0;
+    text-align: center;
+    height: max-content;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: rgb(63, 63, 156);
+    font-size: clamp(6px, 1vw + .9rem, 28px);
+}
+
+.first__container{
+    display: flex;
+    flex-direction: column;
+}
+
+.saleBoxContainer{
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+}

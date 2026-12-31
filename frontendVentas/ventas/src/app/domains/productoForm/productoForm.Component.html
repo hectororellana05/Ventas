@@ -1,0 +1,50 @@
+<sideMenu></sideMenu>
+<section class="main">
+    <nav class="bigNav">
+        <form method="post" #form class="formProduct">
+            <div class="boxSection titleBox">
+                Registrar/Modificar producto
+            </div>
+            <div class="boxSection boxMain">
+                <div class="childBox imgSpace">
+                    <div class="imgContainer"></div>
+                    <label #lbl for="inputImg" class="lblText">agregar imagen</label>
+                    <input type="file" (change)="cambiarTexto(lbl, inp)" #inp class="inputImg" id="inputImg" placeholder=""/>
+                </div>
+                <div class="childBox mainFieldsContainer">
+                    <div class="inputField">
+                        <input [(ngModel)]="nombre" name="nombre" type="text" class="inputProduct" placeholder="ingrese el nombre del producto (debe ser unico)"/>
+                    </div>
+                    <div class="inputField">
+                        <input [(ngModel)]="precioUnitario" name="precioUnitario" type="text" placeholder="ingrese el precio del producto" class="inputProduct"/>
+                    </div>
+                    <div class="inputField">
+                        <span>ingrese las unidades del producto a guardar</span>
+                        <input type="number" [(ngModel)]="cantidad" name="cantidad" placeholder="ingrese la cantidad" min="1" class="inputProduct"/>
+                    </div>
+                    <div class="inputField">
+                        <input type="text" [(ngModel)]="categoria" name="categoria" placeholder="ingrese la subcategoria especifica" class="inputProduct"/>
+                    </div>
+                </div>
+            </div>
+            @if(cantidadAtributos.length > 1){
+                @for(element of cantidadAtributos; track $index){
+                    @if(element > 0){
+                        <div class="boxSection attrBox" >
+                            <div class="inputAttr">
+                                <input type="text" [attr.data-id]="element"  (change)="addAtributo($event)" placeholder="ingrese la caracteristica"/>
+                            </div>
+                            <div class="inputAttr">
+                                <input type="text" [attr.data-id]="element" (change)="addValor($event)" placeholder="ingrese el valor de la caracteristica"/>
+                            </div>
+                        </div>
+                    }
+                }
+            }
+            <div class="boxSection buttonBox">
+                <button class="buttonForm" (click)="agregar()" type="button">agregar nueva caracteristica</button>
+                <button class="buttonForm" (click)="addProducto(form)" type="submit">guardar</button>
+            </div>
+        </form>
+    </nav>
+</section>

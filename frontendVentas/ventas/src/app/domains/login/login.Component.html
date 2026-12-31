@@ -1,0 +1,51 @@
+<section class="form__section">
+    <nav class="nav__form">
+        <div class="info__section">
+            <nav class="infoBackground">
+                <div class="info__text">El proyecto de ventas y productos desarrollado es una
+                    pequeña prueba basica para implementar el diseño y creacion de 
+                    interfaces con angular 22, complementado con un backend implementado 
+                    en .net framework, utilizando orm, patrones de diseño y 2 urls diferentes
+                    para cada proyecto individual, una para angular y otra para .net,
+                    comunicadas mediante el servicio CORS</div>
+            </nav>
+        </div>
+        <form action="POST" class="formSignUp">
+            <div class="form__div">
+                <div class="formSpace title">
+                    Iniciar Sesion
+                </div>
+                <div class="formSpace">
+                    <fieldset class="fieldset__form">
+                        <span>Usuario</span>
+                        <input type="text" [(ngModel)]="nombre" name="usuario" class="inputForm" maxlength="30" required="true"/>
+                    </fieldset>
+                </div>
+                <div class="formSpace">
+                    <fieldset class="fieldset__form">
+                        <span>ingresar contraseña</span>
+                        <input type="password" [(ngModel)]="password" name="password" class="inputForm" maxlength="60" required="true"/>
+                    </fieldset>
+                </div>
+                <div class="formSpace">
+                    <fieldset class="fieldset__form lastField">
+                        <span class="registerSpan">no tienes cuenta? registrate</span>
+                        <button type="button" class="buttonForm" (click)="registrar()">Registrarse</button>
+                    </fieldset>
+                </div>
+                <div class="formSpace lastSpace">
+                    <fieldset class="fieldset__form lastField">
+                        <button type="submit" class="buttonForm" (click)="enviar()">enviar datos</button>
+                    </fieldset>
+                </div>
+            </div>
+        </form>
+    </nav>
+    @if(invalido === true){
+        <div class="error__container">
+            <nav class="error__box">
+                <p>{{mensaje}}</p>
+            </nav>
+        </div>
+    }
+</section>

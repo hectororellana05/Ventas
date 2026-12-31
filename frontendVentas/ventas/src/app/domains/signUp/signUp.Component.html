@@ -1,0 +1,47 @@
+<section class="form__section">
+    <nav class="nav__form">
+        <form action="POST" class="formSignUp">
+            <div class="form__div">
+                <h1>registrar cuenta</h1>
+            </div>
+            <div class="form__div">
+                <div class="formSpace title">
+                    Formulario de registro
+                </div>
+                <div class="formSpace">
+                    <fieldset class="fieldset__form">
+                        <span>ingrese nombre de usuario</span>
+                        <input type="text" [(ngModel)]="userName" name="userName" class="inputForm" maxlength="30" required="true"/>
+                    </fieldset>
+                </div>
+                <div class="formSpace">
+                    <fieldset class="fieldset__form">
+                        <span>ingrese una contraseña segura</span>
+                        <input type="password" [(ngModel)]="password" name="password" class="inputForm" maxlength="60" required="true"/>
+                    </fieldset>
+                </div>
+                <div class="formSpace">
+                    <fieldset class="fieldset__form">
+                        <span>seleccione el rol que le corresponde</span>
+                        <select #rolSelect class="rolSelect" name="rolSelect">
+                            <option value="Administrador">Administrador</option>
+                            <option value="Vendedor">Vendedor</option>
+                        </select>
+                    </fieldset>
+                </div>
+                <div class="formSpace">
+                    <fieldset class="fieldset__form lastField">
+                        <button type="submit" class="buttonForm" (click)="registro(rolSelect.options[rolSelect.selectedIndex].value)">enviar datos</button>
+                    </fieldset>
+                </div>
+            </div>
+        </form>
+    </nav>
+    @if(invalidoNull === true){
+        <div>
+            <nav>
+                <p>{{mensajeNull}}</p>
+            </nav>
+        </div>
+    }
+</section>

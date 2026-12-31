@@ -1,0 +1,147 @@
+.main{
+    width: 100%;
+    min-width: 0;
+    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    z-index: 1000;
+    position: sticky;
+}
+
+.bigNav{
+    width: 80%;
+    max-height: 100vh;
+    height: max-content;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.formProduct{
+    width: 100%;
+    height: inherit;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.boxMain{
+    display: grid;
+    flex-direction: column;
+    grid-template-columns: repeat(2, 1fr);
+    flex-wrap: wrap;
+}
+
+.boxSection{
+    width: 70%;
+    height: max-content;
+}
+
+.imgSpace{
+    display: flex;
+    flex-direction: column;
+}
+
+.imgContainer{
+    width: 300px;
+    height: 300px;
+    min-height: 0;
+    min-width: 0;
+    margin: 20px auto 0px auto;
+    border: 1px solid #bbbaba;
+}
+
+.imgSpace label{
+    cursor: pointer;
+    padding-top: 17px;
+    text-align: center;
+    font-size: clamp(8px, 0.6vw + .2rem, 19px);
+}
+
+.imgSpace input{
+    display: none;
+}
+
+.titleBox{
+    margin-top: 0px;
+    width: 100%;
+    padding: 30px 0px 20px 0px;
+    text-align: center;
+    font-weight: 700;
+    font-size: clamp(10px, 2vw + .45rem, 41px);
+    color: rgb(163, 5, 5);
+}
+
+.childBox{
+    min-width: 300px !important;
+}
+
+.mainFieldsContainer{
+    margin-top: 20px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.inputField{
+    display: block;
+    width: 100%;
+}
+
+.inputField input{
+    border-radius: 5px;
+    border: 1px solid #bbbaba;
+    background-color: rgb(242, 241, 241);
+    height: max-content;
+    padding: 9px;
+    width: 90%;
+    display: block;
+    margin: auto;
+}
+
+.inputField span{
+    display: block;
+    margin: 0px 0px 6px 15px;
+    font-size: clamp(8px, 0.6vw + .2rem, 17px);
+    color: #a99dff;
+}
+
+.attrBox, .buttonBox{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+}
+
+.buttonBox{
+    margin-top: 20px;
+    width: 50%;
+}
+
+.inputAttr{
+    text-align: center;
+    width: 100%;
+}
+
+.inputAttr input{
+    padding: 5px;
+    width: 80%;
+    border: 1px solid #d3d3d3;
+    border-radius: 5px;
+}
+
+.buttonForm{
+    padding: 10px;
+    height: max-content;
+    width: max-content;
+    cursor: pointer;
+    border-radius: 15px;
+    border: 1px solid #aaa;
+    color: rgb(250, 247, 247);
+    background: linear-gradient(56deg, #d0caff, #b3a9ff, #9d90ff);
+    font-size: clamp(12px, 0.6vw + .2rem, 19px);
+    font-weight: 600;
+}

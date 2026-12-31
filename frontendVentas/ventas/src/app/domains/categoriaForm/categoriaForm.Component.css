@@ -1,0 +1,128 @@
+.sectionForm{
+    background-color: #ffffff;
+    height: 100vh;
+    min-height: 0;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.formContainer{
+    width: 80%;
+    min-width: 0;
+    height: 100vh;
+}
+
+.form__category{
+    width: 100%;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.form__box{
+    display: flex;
+    width: 700px;
+    min-width: 0;
+    flex-direction: column;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    padding: 20px;
+    align-content: center;
+}
+
+.spaceBox{
+    width: 100%;
+    height: max-content;
+    display: flex;
+    box-shadow: 0px 1px 3px 0px;
+    box-shadow: #401dcd;
+    padding: 20px;
+    border-radius: 10px;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.fieldsetCategory{
+    width: 45%;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    border: 0px;
+    height: auto;
+}
+
+
+.fieldsetCategory span{
+    color: #401dcd;
+    font-weight: 600;
+    font-size: clamp(8px, 0.8vw + .3rem, 20px);
+    padding: 5px;
+    display: block;
+    height: 45px;
+    min-height: 0;
+}
+
+.lastFieldset{
+    color: #401dcd;
+    border-radius: 10px;
+    border: 0px;
+    font-size: clamp(8px, 0.7vw + .3rem, 20px);
+    width: 100%;
+    font-weight: 600;
+}
+
+.lastFieldset span{
+    text-align: left;
+    display: block;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.input__field{
+    height: max-content;
+    border: 1px solid #d9a4a4;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 3px;
+    padding: 10px;
+    box-shadow: 0px 0px 1px 0px;
+    width: 100%;
+}
+
+.nextBox{
+    margin-top: 25px;
+}
+
+.lastBox{
+    border: 0px;
+    box-shadow: 0px 0px 0px 0px;
+}
+
+.buttonForm{
+    background-color: black;
+    color: #eee9ff;
+    border: 1px solid #ff1313;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: clamp(8px, 0.4vw + .3rem, 20px);
+    margin: auto;
+    padding: 10px;
+}
+
+.errorBox{
+    background-color: #ac0606;
+    color: #ffffff;
+    height: 10px;
+    display: none;
+    font-weight: 600;
+}
+
+.textError{
+    width: 100%;
+    text-align: center;
+}

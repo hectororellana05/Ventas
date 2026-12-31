@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "pehBp7MZtQmwGEkY290Xm0oeHorFFP+xIv56chMgor8=",
+  "Source": "nuevaApiAspNet",
+  "BasePath": "_content/nuevaApiAspNet",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "nuevaApiAspNet\\wwwroot",
+      "Source": "nuevaApiAspNet",
+      "ContentRoot": "C:\\Users\\Héctor Orellana\\OneDrive\\Escritorio\\nuevaApiAspNet\\wwwroot\\",
+      "BasePath": "_content/nuevaApiAspNet",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}

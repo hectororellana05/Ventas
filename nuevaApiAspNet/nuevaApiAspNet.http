@@ -1,0 +1,6 @@
+@nuevaApiAspNet_HostAddress = http://localhost:5239
+
+GET {{nuevaApiAspNet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

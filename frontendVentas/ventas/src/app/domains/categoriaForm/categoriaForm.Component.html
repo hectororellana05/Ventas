@@ -1,0 +1,31 @@
+<sideMenu></sideMenu>
+<section class="sectionForm">
+    <div class="formContainer">
+        <form action="POST" class="form__category">
+            <div class="form__box">
+                <div class="spaceBox firstBox">
+                    <fieldset class="fieldsetCategory">
+                        <span class="firstText">ingrese la categoria</span>
+                        <input type="text" [(ngModel)]="nombre" name="nombre" class="input__field" maxlength="50" required="true"/>
+                    </fieldset>
+                    <fieldset class="fieldsetCategory ">
+                        <span>ingrese la subcategoria especifica (debe ser unica)</span>
+                        <input type="text" [(ngModel)]="subcategoria" name="subcategoria" class="input__field" maxlength="50" required="true"/>
+                    </fieldset>
+                </div>
+                <div class="spaceBox nextBox">
+                    <fieldset class="lastFieldset">
+                            <span>ingrese la descripcion de la subcategoria</span>
+                            <input type="text" [(ngModel)]="descripcion" name="descripcion" class="input__field" maxlength="50" required="true"/>
+                    </fieldset>
+                </div>
+                <div class="spaceBox nextBox errorBox">
+                    <div class="textError">fsdfdfdf</div>
+                </div>
+                <div class="spaceBox nextBox lastBox">
+                    <button class="buttonForm" (click)="agregar()">Enviar datos</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
