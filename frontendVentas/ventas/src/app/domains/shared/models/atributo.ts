@@ -1,4 +1,5 @@
 export interface Atributo{
     id : number,
-    nombre : string
+    nombre : string,
+    tipoDato : string
 }

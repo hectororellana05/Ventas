@@ -35,6 +35,9 @@
                                 <input type="text" [attr.data-id]="element"  (change)="addAtributo($event)" placeholder="ingrese la caracteristica"/>
                             </div>
                             <div class="inputAttr">
+                                <input type="text" [attr.data-id]="element"  (change)="addTipo($event)" placeholder="ingrese el tipo de dato que corresponde al atributo especificado"/>
+                            </div>
+                            <div class="inputAttr">
                                 <input type="text" [attr.data-id]="element" (change)="addValor($event)" placeholder="ingrese el valor de la caracteristica"/>
                             </div>
                         </div>

@@ -46,10 +46,10 @@ namespace nuevaApiAspNet.Controllers
             }
         }
         [HttpPost("atributos")]
-        public async Task<ActionResult<IEnumerable<Atributo>>> agregarAtributos(string[] attr)
+        public async Task<ActionResult<IEnumerable<Atributo>>> agregarAtributos(Atributo[] attr)
         {
-            var len = attr.ToList().Where(x => x.Length > 40).ToArray().Length;
-            var spaces = attr.ToList().Where(x => string.IsNullOrWhiteSpace(x)).ToArray().Length;
+            var len = attr.ToList().Where(x => x.nombre.Length > 40 || x.tipoDato.Length > 40).ToArray().Length;
+            var spaces = attr.ToList().Where(x => string.IsNullOrWhiteSpace(x.nombre)).ToArray().Length;
             if (len > 0 || spaces > 0)
             {
                 return BadRequest("no se pueden enviar datos vacios, ni nombres mayores a 40 caracteres");
@@ -86,10 +86,17 @@ namespace nuevaApiAspNet.Controllers
                 return Ok(validos);
             }
         }
-        //[HttpPost("productoAtributos")]
-        //public async Task<ActionResult<IEnumerable<ProductoAtributo>>> addAtributos(ProductoAtributoDto[] productos)
-        //{
-
-        //}
+        [HttpPost("productoAtributos")]
+        public async Task<ActionResult<IEnumerable<ProductoAtributo>>> addAtributos(ProductoAtributoDto[] productos)
+        {
+            var valid = productos.ToList().Where(x => x.idValor != 0 && x.idProducto != 0).ToList();
+            if (valid.Count > 0)
+            {
+                var validos = await _productoService.addAtributosProductos(productos);
+                return Ok(validos);
+            }
+            else
+                return BadRequest("uno o mas datos estan vacios");
+        }
     }
 }

@@ -33,13 +33,28 @@ namespace nuevaApiAspNet.services
         }
         public async Task<IEnumerable<ProductoAtributo>> addAtributosProductos(ProductoAtributoDto[] productos)
         {
-            var prods = productos.Select(x => new ProductoAtributo
+            var prods = new List<ProductoAtributo>();
+            var invalids = _context.ProductoAtributos.ToList().
+                Where(x => productos.Select(y => (y.idValor, y.idProducto)).
+                ToList().Contains((x.idValor, x.idProducto)) == true).ToList();
+            if(invalids.Count == 0)
             {
-                idProducto = x.idProducto,
-                idValor = x.idValor
-            }).ToList();
-            await _context.ProductoAtributos.AddRangeAsync(prods);
-            await _context.SaveChangesAsync();
+                prods = productos.Select(x => new ProductoAtributo
+                {
+                    idProducto = x.idProducto,
+                    idValor = x.idValor
+                }).ToList();
+                await _context.ProductoAtributos.AddRangeAsync(prods);
+                await _context.SaveChangesAsync();
+            }
+            else
+            {
+                prods = invalids.Select(x => new ProductoAtributo
+                {
+                    idProducto = x.idProducto,
+                    idValor = x.idValor
+                }).ToList();
+            }
             return prods;
         }
     }

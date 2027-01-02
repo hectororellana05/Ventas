@@ -36,6 +36,12 @@ namespace nuevaApiAspNet.Migrations
                         .HasColumnType("character varying(40)")
                         .HasColumnName("nombre");
 
+                    b.Property<string>("tipoDato")
+                        .IsRequired()
+                        .HasMaxLength(40)
+                        .HasColumnType("character varying(40)")
+                        .HasColumnName("tipoDato");
+
                     b.HasKey("Id")
                         .HasName("idAtributo");
 
@@ -218,7 +224,8 @@ namespace nuevaApiAspNet.Migrations
 
                     b.HasIndex("idProducto");
 
-                    b.HasIndex("idValor");
+                    b.HasIndex("idValor", "idProducto")
+                        .IsUnique();
 
                     b.ToTable("ProductoAtributo", (string)null);
                 });

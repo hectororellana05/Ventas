@@ -3,8 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\services\\atributoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:services\\atributoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\services\\iatributoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:services\\iatributoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\models\\atributo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:models\\atributo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\models\\generalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:models\\generalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\dtos\\addvalordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,16 +39,8 @@
       "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:models\\valor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\validators\\validatorproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:validators\\validatorproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\services\\iproductoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:services\\iproductoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\models\\generalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:models\\generalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -37,16 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|c:\\users\\h\u00E9ctor orellana\\onedrive\\escritorio\\ventas\\nuevaapiaspnet\\services\\atributoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A4363223-B625-4CF2-8D82-4AC354A515D1}|nuevaApiAspNet.csproj|solutionrelative:services\\atributoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\nuevaApiAspNet\\services\\ValorService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\nuevaApiAspNet\\services\\IValorService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -56,7 +58,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Bookmark",
@@ -64,19 +66,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ValidatorProducto.cs",
-              "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\validators\\ValidatorProducto.cs",
-              "RelativeDocumentMoniker": "validators\\ValidatorProducto.cs",
-              "ToolTip": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\validators\\ValidatorProducto.cs",
-              "RelativeToolTip": "validators\\ValidatorProducto.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "DocumentIndex": 1,
+              "Title": "IAtributoService.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\services\\IAtributoService.cs",
+              "RelativeDocumentMoniker": "services\\IAtributoService.cs",
+              "ToolTip": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\services\\IAtributoService.cs",
+              "RelativeToolTip": "services\\IAtributoService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAA/AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T04:28:46.691Z"
+              "WhenOpened": "2027-01-02T03:26:02.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Atributo.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\models\\Atributo.cs",
+              "RelativeDocumentMoniker": "models\\Atributo.cs",
+              "ToolTip": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\models\\Atributo.cs",
+              "RelativeToolTip": "models\\Atributo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-02T02:30:47.142Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "ProductoService.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\services\\ProductoService.cs",
+              "RelativeDocumentMoniker": "services\\ProductoService.cs",
+              "ToolTip": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\services\\ProductoService.cs",
+              "RelativeToolTip": "services\\ProductoService.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAgwDQAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-02T00:01:33.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "IProductoService.cs",
               "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\services\\IProductoService.cs",
               "RelativeDocumentMoniker": "services\\IProductoService.cs",
@@ -88,7 +117,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "Venta.cs",
               "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\models\\Venta.cs",
               "RelativeDocumentMoniker": "models\\Venta.cs",
@@ -100,7 +129,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "addValorDto.cs",
               "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\DTOs\\addValorDto.cs",
               "RelativeDocumentMoniker": "DTOs\\addValorDto.cs",
@@ -108,11 +137,12 @@
               "RelativeToolTip": "DTOs\\addValorDto.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAiAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T01:46:33.222Z"
+              "WhenOpened": "2026-12-29T01:46:33.222Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "Valor.cs",
               "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\models\\Valor.cs",
               "RelativeDocumentMoniker": "models\\Valor.cs",
@@ -124,7 +154,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "ValorDto.cs",
               "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\DTOs\\ValorDto.cs",
               "RelativeDocumentMoniker": "DTOs\\ValorDto.cs",
@@ -132,11 +162,12 @@
               "RelativeToolTip": "DTOs\\ValorDto.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAArAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T01:56:14.143Z"
+              "WhenOpened": "2026-12-27T01:56:14.143Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -148,61 +179,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ValorService.cs",
-              "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\nuevaApiAspNet\\services\\ValorService.cs",
-              "RelativeDocumentMoniker": "..\\..\\nuevaApiAspNet\\services\\ValorService.cs",
-              "ToolTip": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\nuevaApiAspNet\\services\\ValorService.cs",
-              "RelativeToolTip": "..\\..\\nuevaApiAspNet\\services\\ValorService.cs",
-              "ViewState": "AQIAABMAAAAAAAAAAAAQwBwAAAANAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T07:00:31.342Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "IValorService.cs",
-              "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\nuevaApiAspNet\\services\\IValorService.cs",
-              "RelativeDocumentMoniker": "..\\..\\nuevaApiAspNet\\services\\IValorService.cs",
-              "ToolTip": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\nuevaApiAspNet\\services\\IValorService.cs",
-              "RelativeToolTip": "..\\..\\nuevaApiAspNet\\services\\IValorService.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABDAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T06:59:11.727Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "GeneralContext.cs",
               "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\models\\GeneralContext.cs",
               "RelativeDocumentMoniker": "models\\GeneralContext.cs",
               "ToolTip": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\models\\GeneralContext.cs",
               "RelativeToolTip": "models\\GeneralContext.cs",
-              "ViewState": "AQIAAFQAAAAAAAAAAAAmwGIAAAAoAAAA",
+              "ViewState": "AQIAAFEAAAAAAAAAAAAmwF4AAABtAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T06:38:46.573Z"
+              "WhenOpened": "2026-12-25T06:38:46.573Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 0,
               "Title": "AtributoService.cs",
               "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\services\\AtributoService.cs",
               "RelativeDocumentMoniker": "services\\AtributoService.cs",
               "ToolTip": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\services\\AtributoService.cs",
               "RelativeToolTip": "services\\AtributoService.cs",
-              "ViewState": "AQIAAAMAAAAAAAAAAAAAABYAAABBAAAA",
+              "ViewState": "AQIAABUAAAAAAAAAAAAgwB0AAAA8AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T06:36:09.791Z"
+              "WhenOpened": "2026-12-25T06:36:09.791Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "ProductoController.cs",
               "DocumentMoniker": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\Controllers\\ProductoController.cs",
               "RelativeDocumentMoniker": "Controllers\\ProductoController.cs",
               "ToolTip": "C:\\Users\\H\u00E9ctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\Controllers\\ProductoController.cs",
               "RelativeToolTip": "Controllers\\ProductoController.cs",
-              "ViewState": "AQIAADMAAAAAAAAAAAAYwD8AAAAdAAAA",
+              "ViewState": "AQIAACwAAAAAAAAAAAAQwDIAAABdAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-24T17:35:28.862Z",
               "EditorCaption": ""

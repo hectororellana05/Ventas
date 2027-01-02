@@ -9,24 +9,25 @@ namespace nuevaApiAspNet.services
     {
         private readonly GeneralContext _generalContext;
         public AtributoService(GeneralContext generalContext) => _generalContext = generalContext;
-        public async Task<IEnumerable<Atributo>> addAtributo(string[] attr)
+        public async Task<IEnumerable<Atributo>> addAtributo(Atributo[] attr)
         {
-            var comunes = await _generalContext.Atributos.Where(x => attr.Contains(x.nombre)).ToListAsync();
+            var comunes = await _generalContext.Atributos.Where(x => attr.Select(y => y.nombre).Contains(x.nombre)).ToListAsync();
             var Atribs = new List<Atributo>();
-            var nuevos = attr.ToList().Where(x => comunes.Select(x => x.nombre).Contains(x) == false).ToList();
+            var nuevos = attr.ToList().Where(y => comunes.Select(x => x.nombre).Contains(y.nombre) == false).ToList();
             Console.WriteLine(nuevos.Count.ToString());
             if (nuevos.Count() > 0)
             {
                 Atribs = nuevos.Select(x => new Atributo
                 {
-                    nombre = x
+                    nombre = x.nombre,
+                    tipoDato = x.tipoDato
                 }).ToList();
                 await _generalContext.Atributos.AddRangeAsync(Atribs);
                 await _generalContext.SaveChangesAsync();
             }
             var vals = comunes.Concat(Atribs).ToList();
             var dictionary = vals.ToDictionary(x => x.nombre, x => x);
-            var finals = attr.ToList().Select(x => dictionary[x]).ToList();
+            var finals = attr.ToList().Select(x => dictionary[x.nombre]).ToList();
             return finals;
         }
         public async Task<IEnumerable<Valor>> addValor(ValorDto[] valores)

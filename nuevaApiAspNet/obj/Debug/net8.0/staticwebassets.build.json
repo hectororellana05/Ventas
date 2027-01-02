@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "pehBp7MZtQmwGEkY290Xm0oeHorFFP+xIv56chMgor8=",
+  "Hash": "sW4D7glK0E6lfoKGwy9uBk/EwnwYxsOgN2FzSSuU+Bs=",
   "Source": "nuevaApiAspNet",
   "BasePath": "_content/nuevaApiAspNet",
   "Mode": "Default",
@@ -10,10 +10,30 @@
     {
       "Name": "nuevaApiAspNet\\wwwroot",
       "Source": "nuevaApiAspNet",
-      "ContentRoot": "C:\\Users\\Héctor Orellana\\OneDrive\\Escritorio\\nuevaApiAspNet\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\Héctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\wwwroot\\",
       "BasePath": "_content/nuevaApiAspNet",
       "Pattern": "**"
     }
   ],
-  "Assets": []
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Héctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\wwwroot\\uploads\\productos\\f0d528fd-bf28-422c-baa8-24b778042cc5.png",
+      "SourceId": "nuevaApiAspNet",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Héctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\wwwroot\\",
+      "BasePath": "_content/nuevaApiAspNet",
+      "RelativePath": "uploads/productos/f0d528fd-bf28-422c-baa8-24b778042cc5.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\productos\\f0d528fd-bf28-422c-baa8-24b778042cc5.png"
+    }
+  ]
 }

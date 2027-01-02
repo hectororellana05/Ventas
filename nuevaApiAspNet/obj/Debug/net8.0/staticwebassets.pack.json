@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Héctor Orellana\\OneDrive\\Escritorio\\ventas\\nuevaApiAspNet\\wwwroot\\uploads\\productos\\f0d528fd-bf28-422c-baa8-24b778042cc5.png",
+      "PackagePath": "staticwebassets\\uploads\\productos\\f0d528fd-bf28-422c-baa8-24b778042cc5.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.nuevaApiAspNet.props",
+      "PackagePath": "build\\nuevaApiAspNet.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.nuevaApiAspNet.props",
+      "PackagePath": "buildMultiTargeting\\nuevaApiAspNet.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.nuevaApiAspNet.props",
+      "PackagePath": "buildTransitive\\nuevaApiAspNet.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.nuevaApiAspNet.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

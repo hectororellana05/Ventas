@@ -92,6 +92,7 @@ namespace nuevaApiAspNet.models
                 entity.ToTable("Atributo");
                 entity.Property(x => x.nombre).HasColumnName("nombre").HasMaxLength(40).IsRequired(true);
                 entity.HasIndex(x => x.nombre).IsUnique(true);
+                entity.Property(x => x.tipoDato).HasColumnName("tipoDato").HasMaxLength(40).IsRequired(true);
             });
             modelBuilder.Entity<Valor>(entity =>
             {
@@ -105,6 +106,7 @@ namespace nuevaApiAspNet.models
                 entity.ToTable("ProductoAtributo");
                 entity.Property(e => e.idProducto).IsRequired(true).HasColumnName("idProducto");
                 entity.Property(e => e.idValor).IsRequired(true).HasColumnName("idValor");
+                entity.HasIndex(e => new { e.idValor, e.idProducto }).IsUnique(true);
             });
         }
     }

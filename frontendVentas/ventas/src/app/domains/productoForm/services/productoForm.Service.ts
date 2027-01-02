@@ -5,6 +5,7 @@ import { Producto } from "../../shared/models/producto";
 import { Atributo } from "../../shared/models/atributo";
 import { Valor } from "../../shared/models/valor";
 import { addValorDto } from "../../shared/models/addValorDto";
+import { AtributoDto } from "../../shared/models/AtributoDto";
 
 @Injectable({
     providedIn : 'root'
@@ -21,7 +22,7 @@ export class productoFormService{
         return resp;
     }
 
-    async addAtributos(atributos : string[]){
+    async addAtributos(atributos : AtributoDto[]){
         let url = "https://localhost:7290/api/Producto/atributos";
         let header = new HttpHeaders({
             'Content-Type' : 'application/json'
